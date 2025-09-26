@@ -19,8 +19,7 @@ document.addEventListener('DOMContentLoaded', function() {
                     const dataUrl = evt.target.result;
                     if (logoImg) logoImg.src = dataUrl;
                     localStorage.setItem('customLogo', dataUrl);
-                    // Reload other headers if they exist (for a multi-page app)
-                    // You might need a more complex way to update all headers instantly
+                 
                 };
                 reader.readAsDataURL(file);
             }
@@ -29,7 +28,7 @@ document.addEventListener('DOMContentLoaded', function() {
 });
 
 const ADMIN_CREDENTIALS = {
-    email: "timekidshosur01@gmail.com",
+    email: "tamilarasancse09@gmail.com",
     password: "secretpassword"
 };
 
