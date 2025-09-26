@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="main-header">
+        <div class="logo">
+            <img src="https://via.placeholder.com/150x50?text=TIME+KIDS" alt="TIME Kids Logo">
+            <span>The pre school that cares!</span>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#">HOME</a></li>
+                <li><a href="#">ABOUT US</a></li>
+                <li><a href="#">PROGRAMS</a></li>
+                <li><a href="#">CURRICULUM</a></li>
+                <li><a href="#">MEDIA</a></li>
+                <li><a href="index.html">BLOG</a></li>
+                <li><a href="#">CONTACT US</a></li>
+            </ul>
+        </nav>
+        <button class="join-btn">Join Us</button>
+    </header>
+
+    <main class="login-main">
+        <div class="login-box">
+            <h2 class="login-title">Admin Login</h2>
+            <form id="admin-login-form" onsubmit="handleLogin(event)">
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" value="timekidshosur01@gmail.com" required>
+                </div>
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" name="password" value="secretpassword" required>
+                </div>
+                <div class="form-group checkbox-group">
+                    <input type="checkbox" id="show-password" onclick="togglePassword()">
+                    <label for="show-password">Show password</label>
+                </div>
+                <button type="submit" class="submit-btn">Submit</button>
+            </form>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

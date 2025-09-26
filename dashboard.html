@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="main-header">
+        <div class="logo">
+            <img src="https://via.placeholder.com/150x50?text=TIME+KIDS" alt="TIME Kids Logo">
+            <span>The pre school that cares!</span>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#">HOME</a></li>
+                <li><a href="#">ABOUT US</a></li>
+                <li><a href="#">PROGRAMS</a></li>
+                <li><a href="#">CURRICULUM</a></li>
+                <li><a href="#">MEDIA</a></li>
+                <li><a href="index.html">BLOG</a></li>
+                <li><a href="#">CONTACT US</a></li>
+            </ul>
+        </nav>
+        <button class="join-btn">Join Us</button>
+    </header>
+
+    <main class="dashboard-main">
+        <aside class="sidebar">
+            <h2>Admin Dashboard [TIMEKIDS]</h2>
+            <ul>
+                <li><a href="dashboard.html" class="active">Blogs</a></li>
+                <li><a href="#">Mailcontacts</a></li>
+                <li><a href="#">Admissioncontacts</a></li>
+                <li><a href="#" id="logout-btn">Logout</a></li>
+            </ul>
+        </aside>
+
+        <section class="content-area">
+            <div class="dashboard-header">
+                <h2>Blogs</h2>
+                <button id="add-blog-btn" class="add-blog-btn">Add blog</button>
+            </div>
+
+            <table class="blog-table">
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Blog Image</th>
+                        <th>Title</th>
+                        <th>Short Description</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody id="blog-list">
+                    
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <div id="blog-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <h3 id="modal-title">Add Blog</h3>
+            <form id="blog-form">
+                <div class="form-group">
+                    <label for="blog-image-file">Blog Image (Placeholder in static environment)</label>
+                    <input type="file" id="blog-image-file" name="blog-image" accept="image/*">
+                </div>
+                <div class="form-group">
+                    <label for="blog-title">Title</label>
+                    <input type="text" id="blog-title" name="title" placeholder="Enter title" required>
+                </div>
+                <div class="form-group">
+                    <label for="blog-short-desc">Short Description</label>
+                    <input type="text" id="blog-short-desc" name="short-description" placeholder="Enter blog short content" required>
+                </div>
+                <div class="form-group">
+                    <label for="blog-content">Blog Content</label>
+                    <textarea id="blog-content" name="content" rows="10" placeholder="Enter full content with simple HTML tags (e.g., &lt;p&gt;, &lt;h3&gt;)" required></textarea>
+                </div>
+                
+                <div class="modal-actions">
+                    <button type="button" class="close-btn-footer">Close</button>
+                    <button type="submit" class="submit-btn">Submit</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', initDashboard);
+    </script>
+</body>
+</html>
